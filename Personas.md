@@ -14,9 +14,7 @@
 
 
 <object data="https://github.com/mobileappdevhm/concept-team_5/raw/master/Persona.pdf" type="application/pdf" width="700px" height="700px">
-    <embed src="https://github.com/mobileappdevhm/concept-team_5/raw/master/Persona.pdf">
-        This browser does not support PDFs. Please download the PDF to view it: <a href="https://github.com/mobileappdevhm/concept-team_5/raw/master/Persona.pdf">Download PDF</a>.</p>
-    </embed>
+    
 </object>
 <pdf>
 

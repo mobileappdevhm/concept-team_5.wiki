@@ -13,6 +13,7 @@
 |Main Goals|International experiences & Get connected
 
 Persona 2
+<pdf>File:../raw/master/Persona.pdf</pdf>
 <img src="https://github.com/mobileappdevhm/concept-team_5/raw/master/Persona.pdf" alt="Florence Printemps"  width="100%">
 
 [Persona](../raw/master/Persona.pdf "Persona Florence Printemps")

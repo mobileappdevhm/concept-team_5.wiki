@@ -13,12 +13,7 @@
 |Main Goals|International experiences & Get connected
 
 
-<object data="https://github.com/mobileappdevhm/concept-team_5/raw/master/Persona.pdf" type="application/pdf" width="700px" height="700px">
-    
-</object>
-<pdf>
-
-https://github.com/mobileappdevhm/concept-team_5/raw/master/Persona.pdf</pdf>
+<embed src="https://github.com/mobileappdevhm/concept-team_5/raw/master/Persona.pdf" width="700px" type='application/pdf'/>
 
 
 [Persona](../raw/master/Persona.pdf "Persona Florence Printemps")

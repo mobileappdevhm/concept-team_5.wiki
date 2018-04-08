@@ -15,6 +15,6 @@
 Persona 2
 <img src="https://raw.githubusercontent.com/mobileappdevhm/concept-team_5/ee10c0f7f1b463a7c46247eaea43374acd770e6c/Persona.pdf" alt="Florence Printemps"  width="100%">
 
-[Persona](../Persona.pdf "Persona Florence Printemps")
+[Persona](../master/Persona.pdf "Persona Florence Printemps")
 
 

@@ -1,7 +1,9 @@
 # Personas
 
+![Florence Printemps](https://github.com/mobileappdevhm/concept-team_5/blob/master/French-Chic-Outfit-Parisian-Shades-of-Ivory-5.jpg)
 
-|Persona 1   |Florence Printemps|
+
+|Florence Printemps| |
 |------------|------------------|
 |Age|29|
 |From|Paris|

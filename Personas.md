@@ -24,3 +24,7 @@ As she is an international student, Florence has to achieve:
 
 As english is not her native language, an easy way to register and apply for courses in english, is advantageous.
 
+
+
+|------------|------------------|
+![](https://scstylecaster.files.wordpress.com/2016/05/jasmine-garnsworthy.jpg?w=194)

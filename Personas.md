@@ -75,3 +75,20 @@ Hobbies.
 
 
 reading Books and Magazines, Tennis
+
+![](https://github.com/mobileappdevhm/concept-team_5/blob/master/421655.jpg)
+|Juergen Junsen| |
+|------------|------------------|
+|Birthday|22.08.1991|
+|Age|26|
+|Location|London, England|
+|Education|University of West London|
+|Subject of Study|Actor Musicianship|
+|E-Mail|juergen.ju@gmail.co.uk|
+|Family|single|
+|Languages|English|
+Goals:
+- see the world
+- was ganz anderes mal tun
+Challenges:
+- get the special certrificate for achieviong 20 ECTS in courses of the university of applied science munich

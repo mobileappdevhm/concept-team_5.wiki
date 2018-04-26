@@ -1,8 +1,8 @@
 Start:
-![screen1](https://github.com/mobileappdevhm/concept-team_5/blob/master/Screen%201.png)
+![screen1](https://github.com/mobileappdevhm/concept-team_5/blob/master/Screen1.png)
 
 Screen2:
-![screen2](https://github.com/mobileappdevhm/concept-team_5/blob/master/choose%20home%20department.png)
+![screen2](https://github.com/mobileappdevhm/concept-team_5/blob/master/choose-home-department.png)
 
 Screen 3:
 ![screen3](https://github.com/mobileappdevhm/concept-team_5/blob/master/department.png)
@@ -17,7 +17,7 @@ Screen 6:
 ![](https://github.com/mobileappdevhm/concept-team_5/blob/master/wishlist.png)
 
 Screen 7:
-![](https://github.com/mobileappdevhm/concept-team_5/blob/master/special%20case.png)
+![](https://github.com/mobileappdevhm/concept-team_5/blob/master/special_case.png)
 
 Screen 8:
 ![](https://github.com/mobileappdevhm/concept-team_5/blob/master/timetable.png)

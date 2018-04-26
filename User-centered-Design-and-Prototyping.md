@@ -16,4 +16,6 @@ Screen 5:
 Screen 6:
 ![](https://github.com/mobileappdevhm/concept-team_5/blob/master/wishlist.png)
 
+Screen 7:
+![](https://github.com/mobileappdevhm/concept-team_5/blob/master/special%20case.png)
 

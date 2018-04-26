@@ -1,5 +1,11 @@
 # The final prototype
 ![Final Paper Prototype](https://github.com/mobileappdevhm/concept-team_5/blob/master/Proto.jpeg)
+Diese Vorlage wurde auch in eine kleine Flutter-App und in einen digitalen Prototyp umgesetzt. Vom digitalen Prototyp existiert sowohl eine Landscape als auch eine Porträt-Version.
+
+# Digitaler Prototyp
+
+hier kann sich die Selma austoben!
+
 
 # Vorüberlegungen
 ![Prototype1](https://github.com/mobileappdevhm/concept-team_5/blob/master/IMG_7951.JPG)

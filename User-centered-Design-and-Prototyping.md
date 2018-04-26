@@ -19,3 +19,5 @@ Screen 6:
 Screen 7:
 ![](https://github.com/mobileappdevhm/concept-team_5/blob/master/special%20case.png)
 
+Screen 8:
+![](https://github.com/mobileappdevhm/concept-team_5/blob/master/timetable.png)

@@ -94,3 +94,42 @@ Goals:
 - was ganz anderes mal tun
 Challenges:
 - get the special certrificate for achieviong 20 ECTS in courses of the university of applied science munich
+
+------------------------------------------------------------------
+
+[Buildl]
+
+|Joao Garcia| |
+|------------|------------------|
+|Age|22|
+|Nationality|Portuguese|
+|Subject of Study|Engineering|
+|E-Mail|joao.garcia@tecnico.lisboa.pt|
+|Languages|Portuguese, English, Spanish|
+
+Goals:
+- Learn about IT
+- have experience with other cultures
+
+Introduction:
+Joao is a Portugese student from Lisabon, who studies engineering and works in an IT-company part-time. As such he is always very interested in seeing how the other universitites develop their interfaces.
+
+Responsbilities:
+Achieving at least 20 ECTS
+Learning how to develop applications and websites
+
+------------------------------------------------------------------
+
+[no a Buildl]
+
+|DiMin Zhong| |
+|------------|------------------|
+|Age|21|
+|From|FoShan|
+|Subject of Study|Computer Science|
+|IQ|120|
+|EQ|90|
+
+DiMin is a student from FoShan. He likes playing computer, so he want to become a game designer and he hoped to learn how to design a game in munic.
+
+In addition to learning, he hopes to make friends with people from different countries and unterstans the culture around the world.

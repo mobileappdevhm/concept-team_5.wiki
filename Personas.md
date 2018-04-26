@@ -77,6 +77,7 @@ Hobbies.
 reading Books and Magazines, Tennis
 
 ![](https://github.com/mobileappdevhm/concept-team_5/blob/master/421655.jpg)
+
 |Juergen Junsen| |
 |------------|------------------|
 |Birthday|22.08.1991|
@@ -87,6 +88,7 @@ reading Books and Magazines, Tennis
 |E-Mail|juergen.ju@gmail.co.uk|
 |Family|single|
 |Languages|English|
+
 Goals:
 - see the world
 - was ganz anderes mal tun

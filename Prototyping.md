@@ -4,7 +4,13 @@ Diese Vorlage wurde auch in eine kleine Flutter-App und in einen digitalen Proto
 
 # Digitaler Prototyp
 ![FirstScreen](https://github.com/mobileappdevhm/concept-team_5/blob/master/Screen1.png)
-
+![FirstScreen](https://github.com/mobileappdevhm/concept-team_5/blob/master/choose-home-department.png)
+![FirstScreen](https://github.com/mobileappdevhm/concept-team_5/blob/master/department.png)
+![FirstScreen](https://github.com/mobileappdevhm/concept-team_5/blob/master/wolke.png)
+![FirstScreen](https://github.com/mobileappdevhm/concept-team_5/blob/master/wishlist.png)
+![FirstScreen](https://github.com/mobileappdevhm/concept-team_5/blob/master/selection.png)
+![FirstScreen](https://github.com/mobileappdevhm/concept-team_5/blob/master/special_case.png)
+![FirstScreen](https://github.com/mobileappdevhm/concept-team_5/blob/master/wishlist.png)
 
 
 # Vorüberlegungen

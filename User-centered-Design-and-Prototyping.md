@@ -4,5 +4,6 @@ Start:
 Screen2:
 ![screen2](https://github.com/mobileappdevhm/concept-team_5/blob/master/choose%20home%20department.png)
 
-
+Screen 3:
+![screen3](https://github.com/mobileappdevhm/concept-team_5/blob/master/department.png)
 

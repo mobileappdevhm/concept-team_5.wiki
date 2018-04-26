@@ -3,8 +3,8 @@
 Diese Vorlage wurde auch in eine kleine Flutter-App und in einen digitalen Prototyp umgesetzt. Vom digitalen Prototyp existiert sowohl eine Landscape als auch eine Porträt-Version.
 
 # Digitaler Prototyp
+![FirstScreen](https://github.com/mobileappdevhm/concept-team_5/blob/master/Screen 1.jpeg)
 
-hier kann sich die Selma austoben!
 
 
 # Vorüberlegungen

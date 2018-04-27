@@ -1,4 +1,4 @@
-Start:
+Screen 1:
 ![screen1](https://github.com/mobileappdevhm/concept-team_5/blob/master/Screen1.png)
 
 Screen2:
